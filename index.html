@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empresa - Obreros y Administrativos</title>
+</head>
+<body>
+  <script type="module">
+    import cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+    new cEmpresa();
+  </script>
+<hr>
+  <div id="empleado" hidden>
+    <div>
+      <h5>Procesar Empleado</h5>
+    </div>
+    <div>
+      <label>Nombre:
+        <input type="text" id="empleado_inNombre" placeholder="Ej: Juan">
+      </label>
+    </div>
+    <div>
+      <label>Tipo (obrero/administrativo):
+        <input type="text" id="empleado_inTipo" placeholder="obrero">
+      </label>
+    </div>
+    <div>
+      <label>Sueldo:
+        <input type="number" id="empleado_inSueldo" placeholder="Ej: 500">
+      </label>
+    </div>
+    <div>
+      <button id="empleado_btCancelar">Cancelar</button>
+      <button id="empleado_btAceptar">Aceptar</button>
+    </div>
+  </div>
+
+  <div>
+    <button id="empresa_btProcesar1Empleado">Procesar un empleado</button>
+  </div>
+
+  <hr>
+
+  <div>
+    Último empleado: <span id="empresa_lblNombre"></span> 
+    (tipo: <span id="empresa_lblTipo"></span>, 
+    sueldo: $<span id="empresa_lblSueldo">0</span>)
+  </div>
+  <hr>
+  <div>
+    Total pagado a obreros: $<span id="empresa_lblTotalObreros">0</span>
+  </div>
+  <div>
+    Promedio pagado a obreros: $<span id="empresa_lblPromedioObreros">0</span>
+  </div>
+  <hr>
+  <div>
+    Total pagado a administrativos: $<span id="empresa_lblTotalAdministrativos">0</span>
+  </div>
+  <div>
+    Promedio pagado a administrativos: $<span id="empresa_lblPromedioAdministrativos">0</span>
+  </div>
+</body>
+</html>
